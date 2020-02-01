@@ -18,6 +18,7 @@ _**Problem Definition V1.1**_
 
 ##  1.4   Identify constraints
 _Step 1_: Prepare a list of design constraints
+
                                              Table 4: Identified constraints
 ![](https://user-images.githubusercontent.com/60176397/73589304-932e0180-44fa-11ea-85f4-8efe1f8fe1ec.png)
 
@@ -26,6 +27,7 @@ _**Problem Definition V1.2**_
 
 ##  1.5   Establish functions
 _Step 1:_ Prepare a list of design functions
+
                                              Table 5: Identified functions
 ![](https://user-images.githubusercontent.com/60176397/73589338-12bbd080-44fb-11ea-9a12-0f5ddc531fa8.png)
 
