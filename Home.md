@@ -1,7 +1,7 @@
 # 1. Problem definition
 **Need Statement:** Decathlon Hubballi is introducing a new gaming arena for novice players. It needs automatic disc throwing machines for various games.
 ##  1.1   Question and answers
-
+![](https://user-images.githubusercontent.com/60176397/73589118-1732ba00-44f8-11ea-9e7f-d9df1b9afc4f.png)
 ##  1.2   Basic surveys and requirements
 
 ##  1.3   Identifying client's objectives
