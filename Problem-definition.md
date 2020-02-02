@@ -16,6 +16,7 @@ _Step 1_: Prepare a list of design objectives
 _**Problem Definition V1.1**_
 <br>Design semi-automatic disc throwing machine, which is able to throw a disc at accurate speed and should be user-friendly.
 
+***
 ##  1.4   Identify constraints
 _Step 1_: Prepare a list of design constraints
 
@@ -25,6 +26,8 @@ _Step 1_: Prepare a list of design constraints
 _**Problem Definition V1.2**_
 <br>Design a semi-automatic disc throwing machine which is able to throw a disc at the accurate speed and should be user-friendly.Machine must not exceed the volume of 4 cubic ft.,should be able to throw 8 to 10 discs ,budget to build should not exceed Rs 2500.
 
+
+***
 ##  1.5   Establish functions
 _Step 1:_ Prepare a list of design functions
 
