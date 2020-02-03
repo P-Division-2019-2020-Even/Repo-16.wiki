@@ -4,6 +4,11 @@
 
 ![](https://github.com/P-Division-2019-2020-Even/Repo-16/blob/master/dfg.png)
 
+### Function Tree
+
+![](https://github.com/P-Division-2019-2020-Even/Repo-16/blob/master/functional1.PNG)
+
+
 
 
 
