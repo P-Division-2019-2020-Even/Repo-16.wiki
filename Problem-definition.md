@@ -5,12 +5,12 @@
 ![](https://user-images.githubusercontent.com/60176397/73589118-1732ba00-44f8-11ea-9e7f-d9df1b9afc4f.png)
 ##  1.2   Basic surveys and requirements
 
-                                             Table 2: Observation from a literature survey
+                                           Table 2: Observation from a literature survey
 ![](https://user-images.githubusercontent.com/60176397/73589252-ce7c0080-44f9-11ea-89e9-15b221d82274.png)
 ##  1.3   Identifying client's objectives
 _Step 1_: Prepare a list of design objectives
 
-                                             Table 3: Objective identified
+                                           Table 3: Objective identified
 ![](https://user-images.githubusercontent.com/60176397/73589278-29adf300-44fa-11ea-8257-e4a5bd6d5b52.png)
 
 _**Problem Definition V1.1**_
