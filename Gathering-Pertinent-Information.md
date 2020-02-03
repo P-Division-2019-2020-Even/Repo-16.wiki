@@ -16,17 +16,18 @@ Automatic Targeting Frisbee Launcher. This machine uses a camera to automaticall
 This is one of a best example of robot thrower of a mechatronic design.
 
  ## Some similar models:
-![](http://www.madehow.com/images/hpm_0000_0005_0_img0075.jpg)
 
-Fig.1.Prototype Model
+![](https://i.ytimg.com/vi/VvoXtFS03Lw/maxresdefault.jpg)
+
+Fig.1.Model 1
 
 ![](http://cybersam.com/wp-content/uploads/2010/12/Frisbee_Thrower.png)
 
-Fig.2 Model 1
+Fig.2 Model 2
 
 ![](https://lh3.googleusercontent.com/proxy/lTOSj-jlkcycOByfJoM1BNyEPOwdpS3GssXEVJ9yfyGvmDORvBtaS4fohSzVVOVGy-InkIDz66aQxm1gMqPYuX200l9vIqDjGglnHsjmDlF55trX9eW3SGf3P8k8bA)
 
-  Fig.3 Model 2
+  Fig.3 Model 3
 
 ![](https://i.ytimg.com/vi/mCn-YSVi3-A/hqdefault.jpg)
 
