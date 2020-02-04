@@ -2,6 +2,8 @@
 
 ![](https://github.com/P-Division-2019-2020-Even/Repo-16/blob/master/1.png)
 
+![](https://github.com/P-Division-2019-2020-Even/Repo-16/blob/master/2.png)
+
 The sub units identified are as follows:
  
 1.Disc Handling Unit   
