@@ -14,7 +14,7 @@
 
 ### Functional Clustering 
 
-![](https://github.com/P-Division-2019-2020-Even/Repo-16/blob/master/functional2.PNG)
+![](https://github.com/P-Division-2019-2020-Even/Repo-16/blob/master/3.jpg)
 
 ##  Establishing Means-Morphological Chart
 
