@@ -9,11 +9,11 @@ Flying discs (including Frisbees) can be thrown in many ways. Each throw involve
  ## Some similar robots:
  * Presently there are some similar robots of a Frisbee launcher for example:
 
-1. FRISBEE LAUNCHER: [click here for video](https://www.youtube.com/watch?v=VvoXtFS03Lw)
-Automatic Targeting Frisbee Launcher. This machine uses a camera to automatically aim for the colored target that you selected.It uses a very powerful DC motor to induce linear and rotational motion of the frisbees and shoot them at the target.A servo motor ostensibly pushed the little frisbees out of the frisbee containment tower (dirty tin coffee can) and towards the DC motor.
+1. [FRISBEE LAUNCHER: ](https://www.youtube.com/watch?v=VvoXtFS03Lw)
+Automatic Targeting Frisbee Launcher. This machine uses a camera to automatically aim for the colored target that you selected. It uses a very powerful DC motor to induce linear and rotational motion of the frisbees and shoot them at the target. A servo motor ostensibly pushed the little frisbees out of the frisbee containment tower (dirty tin coffee can) and towards the DC motor.
 
-2. FRISBEE THROWING BOT : [click here for video](https://www.youtube.com/watch?v=mCn-YSVi3-A)
-This is one of a best example of robot thrower of a mechatronic design.
+2. [FRISBEE THROWING BOT: ](https://www.youtube.com/watch?v=mCn-YSVi3-A)
+This is one of the best examples of a robot thrower of mechatronic design.
 
  ## Some similar models:
 
@@ -42,7 +42,7 @@ Fig.2 Model 2
 |   2   |DC motor    | Transforms electric energy into       | https://www.youtube.com/watch?v=LAtPHANEfQo  |
 |       |            | mechanical energy in form of rotation.|                                              |
 |   3   |Breadboard  | Gives an easy circuiting way.         | https://www.youtube.com/watch?v=6WReFkfrUIk  |
-|   4   |Arduino     |It is the microprocessor,graphics      | https://www.youtube.com/watch?v=uoG8QTLJTl0  |
+|   4   |Arduino     |It is the microprocessor, graphics      | https://www.youtube.com/watch?v=uoG8QTLJTl0  |
 |       |Mega 2560   | processing unit.                      |                                              |
 |   5   |USB cable   |Used for connections.                  | https://www.youtube.com/watch?v=sNJ4_LOzugU  |
 |   6   |Arduino IDE | ...                                   | https://www.youtube.com/watch?v=8VGTYGUJRXE  |
@@ -56,16 +56,16 @@ Fig.2 Model 2
 
 2.Mechanics of frisbee throwing.Retrieved from http://www.cs.cmu.edu/afs/cs/academic/class/16741-s07/www/sample_projects/spurushw_report.pdf
 
-3.Making a frisbee launcher.Retrieved from https://www.youtube.com/watch?v=0rFILFGE1TU
+3. Making a frisbee launcher. Retrieved from https://www.youtube.com/watch?v=0rFILFGE1TU
 
 4.Frisbee thrower.Retrieved from https://www.youtube.com/watch?v=3-TDqY5qfkw
 
-5.Frisbee launching machine.Retreived from https://www.youtube.com/watch?v=KLrsyy4Pnf4
+5.Frisbee launching machine.Retrieved from https://www.youtube.com/watch?v=KLrsyy4Pnf4
 
 6.Team Friz-G Frisbee Throwing Robot.Retrieved from https://www.youtube.com/watch?v=d4uiqFGwdAU
 
 7.`DIY frisbee launcher.Retrieved from https://www.youtube.com/watch?v=qI-g4QXSUcI
 
-8.Disc throwing machine presentation.Retrieved from https://www.youtube.com/watch?v=vw0qsGpJOEc
+8.The disc throwing machine presentation.Retrieved from https://www.youtube.com/watch?v=vw0qsGpJOEc
 
-9.`Ultimate Frisbee Throwing Machine.Retrieved from https://www.youtube.com/watch?v=QZpep_umsRA
+9.`Ultimate Frisbee Throwing Machine. Retrieved from https://www.youtube.com/watch?v=QZpep_umsRA
