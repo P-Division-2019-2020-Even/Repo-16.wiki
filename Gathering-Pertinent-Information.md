@@ -37,17 +37,13 @@ Fig.2 Model 2
  ## List of some basic components required
 | Sl.No | Components | Mechanism                             | Links                                        |
 |  -    |    -       |  -                                    |          -                                   |
-|   1   |Servo motor | Electrical device which can push or   | https://www.youtube.com/watch?v=LXURLvga8bQ  |
-|       |            | rotate an object with great precision.|                                              |
-|   2   |DC motor    | Transforms electric energy into       | https://www.youtube.com/watch?v=LAtPHANEfQo  |
-|       |            | mechanical energy in form of rotation.|                                              |
+|   1   |Servo motor | Electrical device which can push or rotate an object with great precision.| https://www.youtube.com/watch?v=LXURLvga8bQ  |
+|   2   |DC motor    | Transforms electric energy into mechanical energy in the form of rotation.     | https://www.youtube.com/watch?v=LAtPHANEfQo  |
 |   3   |Breadboard  | Gives an easy circuiting way.         | https://www.youtube.com/watch?v=6WReFkfrUIk  |
-|   4   |Arduino     |It is the microprocessor, graphics      | https://www.youtube.com/watch?v=uoG8QTLJTl0  |
-|       |Mega 2560   | processing unit.                      |                                              |
+|   4   |Arduino Mega 2560 |It is the microprocessor, graphics processing unit.| https://www.youtube.com/watch?v=uoG8QTLJTl0  |
 |   5   |USB cable   |Used for connections.                  | https://www.youtube.com/watch?v=sNJ4_LOzugU  |
 |   6   |Arduino IDE | ...                                   | https://www.youtube.com/watch?v=8VGTYGUJRXE  |
-|   7   |Matlab(with |Used for programming the device.       | https://www.youtube.com/watch?v=ksUSdFlAkAI  |                            
-|       |Arduino IO) |                                       |                                              |
+|   7   |Matlab(with Arduino IO)|Used for programming the device.       | https://www.youtube.com/watch?v=ksUSdFlAkAI  |                            
 |   8   |Wheels      |It adds convenience and mobility.      | https://www.youtube.com/watch?v=dD5ws4Qmko0  |
 
  ## References
