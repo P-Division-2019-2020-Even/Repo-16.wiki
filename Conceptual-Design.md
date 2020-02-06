@@ -22,20 +22,20 @@
 
 ## Concept Generation
 
-![](https://lh5.googleusercontent.com/proxy/h-j6S-DA0KYwSBDm-ObFkqly8k42azKyyAhccy1iqoujWiNYs5xk8vbhVj9fFGsgH7MSaQC5RrfRB0HDMGRuvMH4Ez1uPsVZChKo5w)
+![](https://user-images.githubusercontent.com/60176397/73915670-dbc23200-48e1-11ea-8aa4-425fa1f27157.jpeg)
 
                                Concept Design 1
 
-![](https://image.slidesharecdn.com/conceptsketches-101201130234-phpapp02/95/frisbee-thrower-concepts-part-1-4-638.jpg?cb=1422630179)
+![](https://user-images.githubusercontent.com/60176397/73915628-c816cb80-48e1-11ea-9abe-15d0e424c018.jpeg)
                               
                                Concept Design 2
 
 
-![](https://image.slidesharecdn.com/pdd-team12-assignment5-sketches2-101201134837-phpapp02/95/frisbee-thrower-prototype-1-638.jpg?cb=1422571514)
+![](https://user-images.githubusercontent.com/60176397/73915576-ab7a9380-48e1-11ea-8196-592c9eeb0e76.jpeg)
 
                                Concept Design 3
 
-![](https://www.appropedia.org/images/0/05/CcatFrisbee2.jpg)
+![](https://user-images.githubusercontent.com/60176397/73915507-88e87a80-48e1-11ea-9a6c-3dea3dc5da50.jpeg)
 
                                Concept Design 4
 
