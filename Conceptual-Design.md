@@ -20,6 +20,14 @@
 
 ![](https://github.com/P-Division-2019-2020-Even/Repo-16/blob/master/xdcfgvhb.png)
 
+The Subsystems identified are :
+
+1.Storing Unit
+
+2.Disc rotating Unit
+
+3.Launcher Unit 
+
 ## Concept Generation
 
 ![](https://user-images.githubusercontent.com/60176397/73915670-dbc23200-48e1-11ea-8aa4-425fa1f27157.jpeg)
