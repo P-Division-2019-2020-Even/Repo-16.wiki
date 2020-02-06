@@ -11,7 +11,7 @@
 _Step 1_: Prepare a list of design objectives
 
                                            Table 3: Objective identified
-![](https://user-images.githubusercontent.com/60176397/73589278-29adf300-44fa-11ea-8257-e4a5bd6d5b52.png)
+![](https://user-images.githubusercontent.com/60176397/73914865-22af2800-48e0-11ea-9eb5-841bbc94be65.png)
 
 _**Problem Definition V1.1**_
 <br>Design semi-automatic disc throwing machine, which is able to throw a disc at accurate speed and should be user-friendly.
