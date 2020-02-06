@@ -9,12 +9,12 @@
 
 ### Function Tree
 
-![](https://github.com/P-Division-2019-2020-Even/Repo-16/blob/master/clustering.jpeg)
+![](https://user-images.githubusercontent.com/60176397/73931129-c3f8a700-48fd-11ea-877c-2133e24d59c0.png)
 
 
 ### Functional Clustering 
 
-![](https://github.com/P-Division-2019-2020-Even/Repo-16/blob/master/3.jpg)
+![](https://user-images.githubusercontent.com/60176397/73931059-a3c8e800-48fd-11ea-990b-84c2dc0406c3.png)
 
 ##  Establishing Means-Morphological Chart
 
